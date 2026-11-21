@@ -64,7 +64,7 @@ verification:
   confidence_threshold: 0.6
 
 evaluation:
-  eval_file: data/eval/eval.jsonl
+  eval_file: data/eval/partA_test.jsonl
   results_dir: results
   nli_model: cross-encoder/nli-roberta-base
   unsupported_threshold: 0.5
