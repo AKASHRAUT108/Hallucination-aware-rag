@@ -1,0 +1,25 @@
+{"id": "q02", "question": "How many weeks of a semester are devoted to instruction and laboratory work?", "answers": ["14 weeks"], "answerable": true, "section": "2"}
+{"id": "q03", "question": "How many weeks are set aside for the semester-end examinations, including practicals?", "answers": ["04 weeks", "4 weeks"], "answerable": true, "section": "2"}
+{"id": "q04", "question": "During which months does the odd term run?", "answers": ["July to December"], "answerable": true, "section": "3"}
+{"id": "q05", "question": "What minimum attendance may a student keep without producing any proof for absence?", "answers": ["75%"], "answerable": true, "section": "5"}
+{"id": "q10", "question": "How long is each period in the slot-based timetable?", "answers": ["60 minutes"], "answerable": true, "section": "6.3"}
+{"id": "q12", "question": "Within how many instructional days of the start of the term can a student drop a course?", "answers": ["10 instructional days", "ten instructional days"], "answerable": true, "section": "6.9"}
+{"id": "q13", "question": "What is the maximum number of courses that can be withdrawn in a semester?", "answers": ["Maximum two courses", "two courses"], "answerable": true, "section": "6.6"}
+{"id": "q16", "question": "What share of the total credits of Semesters I and II is needed to progress from the first to the second year?", "answers": ["60%"], "answerable": true, "section": "6.12"}
+{"id": "q17", "question": "What minimum CGPA is required to complete the Dual Major?", "answers": ["5.25"], "answerable": true, "section": "6.14"}
+{"id": "q20", "question": "What is the maximum number of courses a student may register for in the Summer Term?", "answers": ["maximum four courses", "four courses"], "answerable": true, "section": "9"}
+{"id": "q22", "question": "What is the maximum share of total credits that can come from NPTEL courses within the first degree?", "answers": ["20%"], "answerable": true, "section": "8"}
+{"id": "q25", "question": "How many days before the start of the End Term Exams must the question paper be prepared by faculty?", "answers": ["30 days"], "answerable": true, "section": "12.10"}
+{"id": "q26", "question": "Within how many working days after the last examination are results declared?", "answers": ["15 - 20 working days"], "answerable": true, "section": "14"}
+{"id": "q27", "question": "After how many months from the declaration of results are applications for rechecking no longer entertained?", "answers": ["three months"], "answerable": true, "section": "14"}
+{"id": "q29", "question": "What happens to mobile phones confiscated during an examination?", "answers": ["will not be returned", "not be returned"], "answerable": true, "section": "16.2.2"}
+{"id": "q33", "question": "Who is the current Vice Chancellor of Galgotias University?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q34", "question": "How many students are admitted to the B.Tech programme every year?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q36", "question": "Does the university run bus services from Delhi?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q38", "question": "What is the phone number of the Controller of Examinations?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q39", "question": "In which year was Galgotias University established?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q42", "question": "What fine is charged for dropping a course?", "answers": [], "answerable": false, "type": "trap", "note": "A fine exists for a semester drop (Rs. 7000), not for dropping a course"}
+{"id": "q43", "question": "What is the minimum passing SGPA for Ph.D programs?", "answers": [], "answerable": false, "type": "trap", "note": "12.17.3 gives SGPA minimums for UG and PG only"}
+{"id": "q44", "question": "What penalty does a student receive for possessing a mobile phone for the first time?", "answers": [], "answerable": false, "type": "trap", "note": "16.2.2 lists possible penalties but fixes none for this case"}
+{"id": "q45", "question": "What fee must be paid to apply for re-evaluation of an answer script?", "answers": [], "answerable": false, "type": "trap", "note": "Re-evaluation and the 10% change rule are described; no fee is stated"}
+{"id": "q46", "question": "How many hours does the End Term Examination last?", "answers": [], "answerable": false, "type": "trap", "note": "12.10 says duration is assigned by the Dean per template; no fixed hours"}

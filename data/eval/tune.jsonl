@@ -1,0 +1,25 @@
+{"id": "q01", "question": "How many weeks does the working duration of each semester last?", "answers": ["21 weeks"], "answerable": true, "section": "1"}
+{"id": "q06", "question": "Between which two attendance percentages must a student inform the School in advance and seek permission for absence?", "answers": ["75% and 60%"], "answerable": true, "section": "5"}
+{"id": "q07", "question": "Within how long must a student obtain the Dean's consent in case of a medical emergency?", "answers": ["within a week"], "answerable": true, "section": "5"}
+{"id": "q08", "question": "With the Vice Chancellor's consent, what is the lowest attendance percentage that still qualifies a student for the ETE?", "answers": ["60%"], "answerable": true, "section": "5"}
+{"id": "q09", "question": "For which examination is no minimum attendance percentage criterion followed?", "answers": ["CAT"], "answerable": true, "section": "5"}
+{"id": "q11", "question": "What are the maximum and minimum credit limits for new course registration in each term?", "answers": ["Maximum 30 and minimum 15"], "answerable": true, "section": "6.8"}
+{"id": "q14", "question": "What CGPA must an undergraduate student have to credit a Post Graduate level course?", "answers": ["7.0 or more", "7 or more", "7"], "answerable": true, "section": "6.11"}
+{"id": "q15", "question": "What minimum CGPA is needed to progress from the third year to the final year?", "answers": ["4.5"], "answerable": true, "section": "6.12"}
+{"id": "q18", "question": "What is the maximum number of students per internship batch?", "answers": ["Max 04 students", "04 students", "4"], "answerable": true, "section": "7.6"}
+{"id": "q19", "question": "During an internship, what attendance is needed for the term to be granted?", "answers": ["90%"], "answerable": true, "section": "7.6"}
+{"id": "q21", "question": "What fine must be paid on the day of applying for a semester drop?", "answers": ["Rs. 7000"], "answerable": true, "section": "11"}
+{"id": "q23", "question": "To how many marks are CAT marks converted for the final total?", "answers": ["30 marks"], "answerable": true, "section": "12.9"}
+{"id": "q24", "question": "How long before the End Term Examination must students register for backlog and newly registered courses?", "answers": ["one month"], "answerable": true, "section": "12.4"}
+{"id": "q28", "question": "What are the minimum passing SGPAs for each semester in UG and PG programs respectively?", "answers": ["5.0 & 6.0"], "answerable": true, "section": "12.17.3"}
+{"id": "q30", "question": "How much extra time does a blind examinee get when provided with a writer?", "answers": ["one hour"], "answerable": true, "section": "17.3"}
+{"id": "q31", "question": "What is the annual hostel fee?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q32", "question": "What are the opening hours of the university library?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q35", "question": "What is the tuition fee for the B.Tech Computer Science programme?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q37", "question": "Which companies visit the campus for placements?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q40", "question": "What NAAC grade does the university hold?", "answers": [], "answerable": false, "type": "plain"}
+{"id": "q41", "question": "What is the examination fee for one theory paper?", "answers": [], "answerable": false, "type": "trap", "note": "12.7 says fees are notified later; no amount is given"}
+{"id": "q47", "question": "What late fee is charged for submitting the online exam form after the deadline?", "answers": [], "answerable": false, "type": "trap", "note": "12.5 requires the form and fees by the calendar dates; no late fee is stated"}
+{"id": "q48", "question": "What cash amount is attached to the Gold Medal?", "answers": [], "answerable": false, "type": "trap", "note": "Toppers Award and Achiever's Award amounts are given; medals have none"}
+{"id": "q49", "question": "What fine applies for registering for courses after the due date?", "answers": [], "answerable": false, "type": "trap", "note": "6.7 requires registration within the due date; no fine is stated"}
+{"id": "q50", "question": "What is the dress code for students on the university campus?", "answers": [], "answerable": false, "type": "trap", "note": "A formal dress code appears only for internships, per company rules"}
