@@ -29,14 +29,17 @@ COPY app/ ./app/
 COPY .env.example ./.env.example
 
 
-# data: processed chunks + FAISS index + eval set.
-# If your index lives elsewhere (data/processed/ or config path), adjust.
-COPY data/processed/ ./data/processed/
+# data: only the eval set is needed at runtime for the demo's example questions
 COPY data/eval/ ./data/eval/
-COPY results/ ./results/
-
+COPY data/raw/ ./data/raw/
+RUN python -m src.ingestion.build_corpus \
+ && python -m src.ingestion.chunker \
+ && python -m src.retrieval.vector_store --build
+ 
 EXPOSE 7860
 HEALTHCHECK --interval=30s --timeout=5s --start-period=60s --retries=3 \
     CMD curl -f http://localhost:8501/_stcore/health || exit 1
+
+    # build the FAISS index from raw documents at build time
 
 CMD streamlit run app/demo.py --server.port=$PORT --server.address=0.0.0.0 --server.headless=true
