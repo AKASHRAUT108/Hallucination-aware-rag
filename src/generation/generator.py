@@ -4,11 +4,13 @@ Backends (config generation.backend):
   hf_causal   instruction-tuned decoder model, e.g. Qwen/Qwen2.5-1.5B-Instruct (best citations)
   hf_seq2seq  e.g. google/flan-t5-base (small and fast, but often skips citations)
   anthropic   Claude via API (needs ANTHROPIC_API_KEY)
+  groq        Llama/Qwen via Groq API (needs GROQ_API_KEY)
 """
 import os
 
 from src.utils.helpers import load_config
-
+from dotenv import load_dotenv
+load_dotenv()
 RULES_SHORT = (
     "Answer the question using ONLY the numbered passages below. "
     "Reply in one or two short, direct sentences. Do not quote the passages, and do not use the word "
@@ -28,6 +30,9 @@ RULES_COMPLETE = (
 
 STYLES = {"short": RULES_SHORT, "complete": RULES_COMPLETE}
 RULES = RULES_COMPLETE            # kept for backwards compatibility
+
+# Default Groq model. Change this if you want a different one.
+DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b"
 
 
 def build_prompt(question: str, passages: list[dict], style: str = "complete") -> str:
@@ -61,6 +66,8 @@ class Generator:
             return self._seq2seq(prompt)
         if self.backend == "anthropic":
             return self._anthropic(prompt)
+        if self.backend == "groq":
+            return self._groq(prompt)
         raise ValueError(f"Unknown generation.backend: {self.backend}")
 
     # ---- Hugging Face
@@ -104,3 +111,23 @@ class Generator:
         msg = self._client.messages.create(model=self.anthropic_model, max_tokens=self.max_new_tokens,
                                            temperature=0.0, messages=[{"role": "user", "content": prompt}])
         return "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
+
+    # ---- Groq API (OpenAI-compatible)
+    def _groq(self, prompt: str) -> str:
+        if self._client is None:
+            from openai import OpenAI
+            if not os.getenv("GROQ_API_KEY"):
+                raise RuntimeError("Set the GROQ_API_KEY environment variable to use this backend.")
+            self._client = OpenAI(
+                api_key=os.environ["GROQ_API_KEY"],
+                base_url="https://api.groq.com/openai/v1",
+            )
+        model = self.model_name if "/" not in self.model_name else DEFAULT_GROQ_MODEL
+        resp = self._client.chat.completions.create(
+            model=model,
+            messages=[{"role": "user", "content": prompt}],
+            max_tokens=2048,
+            reasoning_effort="low",
+            temperature=0.0,
+        )
+        return (resp.choices[0].message.content or "").strip()

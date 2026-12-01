@@ -1,0 +1,26 @@
+services:
+  rag:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hallucination-aware-rag:latest
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      # dev-only: persist index/results without rebuilding the image
+      - ./data:/app/data
+      - ./results:/app/results
+    restart: unless-stopped
+
+  # one-shot eval — not started by default; run with:
+  # docker compose run --rm eval
+  eval:
+    image: hallucination-aware-rag:latest
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+    command: ["python", "-m", "src.evaluation.run_eval"]
+    profiles: ["tools"]

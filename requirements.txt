@@ -10,3 +10,10 @@ sentence-transformers>=3.0
 # transformers, torch                  (stage 5-6, comes with sentence-transformers)
 # scikit-learn, pandas, matplotlib     (stage 8)
 # streamlit                            (stage 9)
+streamlit
+matplotlib
+streamlit
+matplotlib
+openai
+openai
+python-dotenv

@@ -39,6 +39,7 @@ class HallucinationAwareRAG:
         Stage 7 uses this to sweep thresholds without regenerating answers."""
         passages = self.retriever.retrieve(question)[: self.generator.max_passages]
         raw = self.generator.generate(question, passages)
+        print(f"[DEBUG] passages={len(passages)} raw={raw!r}")
         if is_refusal(raw, self.refusal_phrases):
             return RAGResult(question, self.abstain_message, raw, passages, [], abstained=True, confidence=0.0)
         checks = check_answer(raw, passages, self.nli, self.window_sentences)

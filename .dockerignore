@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.git/
+.gitignore
+notebooks/
+docs/images/
+data/raw/
+.streamlit/
+.env
+results/figures/
+*.md
